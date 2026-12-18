@@ -17,7 +17,7 @@ if st.button("اكتب القصة 🚀", type="primary"):
         with st.spinner("جاري كتابة القصة..."):
             prompt = f"اكتب قصة عن {idea} ونوعها {genre} وطولها {length}"
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.5-flash-lite",
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     system_instruction="انت كاتب قصص خياليه، مفهومه و بسيطة"
