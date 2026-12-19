@@ -9,7 +9,7 @@ st.title("✨ كاتب القصص الذكي")
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
 idea = st.text_input("فكرة القصة:")
-genre = st.selectbox("نوع القصة:", ["خيال علمي", "مغامرة", "غموض"])
+genre = st.selectbox("نوع القصة:", ["خيال علمي", "مغامرة","رومانسية","فانتزيا","سحر","سوداوية", "غموض"])
 length = st.radio("طول القصة:", ["قصيرة", "متوسطة", "طويلة"], horizontal=True)
 
 if st.button("اكتب القصة 🚀", type="primary"):
